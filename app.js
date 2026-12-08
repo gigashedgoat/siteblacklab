@@ -234,8 +234,25 @@
     if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1));
   });
 
+  /* ---------- lightbox provas ---------- */
+  var provaLb = $('#provaLb'), provaLbImg = $('#provaLbImg');
+  if (provaLb) {
+    $$('.prova-item').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        provaLbImg.src = btn.dataset.src;
+        provaLb.hidden = false;
+        document.body.classList.add('locked');
+      });
+    });
+    $('#provaLbClose').addEventListener('click', function () {
+      provaLb.hidden = true;
+      document.body.classList.remove('locked');
+    });
+  }
+
   /* ---------- teclado ---------- */
   document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && provaLb && !provaLb.hidden) { provaLb.hidden = true; document.body.classList.remove('locked'); return; }
     var modal = !lb.hidden ? lb : (!wrap.hidden ? wrap : null);
     if (!modal) return;
     if (e.key === 'Escape') { modal === lb ? closePlayer() : closeDrawer(); return; }

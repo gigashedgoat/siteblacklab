@@ -108,7 +108,13 @@ ul{list-style:none}
 .provas-wrap{overflow:hidden;-webkit-mask:linear-gradient(to right,transparent 0,#000 60px,#000 calc(100% - 60px),transparent 100%);mask:linear-gradient(to right,transparent 0,#000 60px,#000 calc(100% - 60px),transparent 100%)}
 .provas-track{display:flex;gap:10px;width:max-content;animation:marquee 55s linear infinite}
 .provas-track:hover{animation-play-state:paused}
-.provas-track img{height:180px;width:auto;object-fit:cover;flex:none;border-radius:6px}
+.prova-item{flex:none;padding:0;border:0;background:none;cursor:zoom-in;border-radius:6px;overflow:hidden;transition:transform .3s var(--ease)}
+.prova-item:hover{transform:scale(1.03)}
+.prova-item img{height:180px;width:auto;object-fit:cover;display:block;border-radius:6px}
+.prova-lb{position:fixed;inset:0;z-index:210;display:flex;align-items:center;justify-content:center;padding:24px}
+.prova-lb[hidden]{display:none}
+.prova-lb-bg{position:absolute;inset:0;background:rgba(0,0,0,.88);border:0;cursor:pointer}
+.prova-lb-img{position:relative;max-height:90vh;max-width:90vw;border-radius:10px;object-fit:contain;animation:rise .25s var(--ease)}
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* CTA */
