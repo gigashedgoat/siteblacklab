@@ -88,7 +88,8 @@
         img.onerror = function () { img.replaceWith(placeholder(i)); };
         c.appendChild(img);
       } else if (v.src) {
-        var fv = el('video'); fv.muted = true; fv.loop = true; fv.playsInline = true; fv.preload = 'metadata'; fv.src = v.src + '#t=0.5';
+        var fv = el('video'); fv.muted = true; fv.loop = true; fv.playsInline = true; fv.preload = 'none';
+        fv.src = v.src.replace('midia/', 'midia/preview/');
         c.appendChild(fv);
       } else {
         c.appendChild(placeholder(i));
