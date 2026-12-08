@@ -33,7 +33,17 @@
       intro.classList.add('out');
       try { sessionStorage.setItem('bl-intro', '1'); } catch (e) {}
     };
-    setTimeout(done, 2600);
+    var started = false;
+    var start = function () {
+      if (started) return;
+      started = true;
+      document.documentElement.classList.add('fonts-ok');
+      setTimeout(done, 2600);
+    };
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(start);
+      setTimeout(start, 1200);
+    } else { start(); }
     intro.addEventListener('click', done);
   }
 
