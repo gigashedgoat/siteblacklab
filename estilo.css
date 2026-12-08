@@ -20,8 +20,7 @@ ul{list-style:none}
 .intro{position:fixed;inset:0;z-index:200;background:#000;display:flex;align-items:center;justify-content:center;width:100%;transition:opacity .6s ease,visibility .6s}
 .intro.out{opacity:0;visibility:hidden}
 .seen .intro{display:none}
-.intro-name{font:700 38px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;opacity:0}
-.fonts-ok .intro-name{animation:introFade 2s ease both}
+.intro-logo{width:260px;height:auto;animation:introFade 2.2s ease both}
 @keyframes introFade{0%{opacity:0}30%{opacity:1}70%{opacity:1}100%{opacity:0}}
 
 /* HEADER */
@@ -175,7 +174,7 @@ ul{list-style:none}
   .lb-stage video,.lb-stage .ph-box{width:100%;height:auto;max-height:100%}
   .lb-bottom{background:linear-gradient(transparent,rgba(0,0,0,.85) 40%);left:0;right:0;bottom:0;padding:40px 16px 16px}
   /* intro */
-  .intro-name{font-size:26px;letter-spacing:.14em}
+  .intro-logo{width:180px}
   /* hero */
   .hero{padding:32px 20px 28px}
   .hero h1{font-size:1.75rem;line-height:.95}
