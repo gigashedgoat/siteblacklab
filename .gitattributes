@@ -1,0 +1,5 @@
+# Normaliza finais de linha
+* text=auto
+*.mp4 binary
+*.png binary
+*.jpg binary

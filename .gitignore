@@ -1,0 +1,7 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# JPEGs duplicados (usar só os PNGs)
+assets/*.jpeg
+assets/*.jpg
