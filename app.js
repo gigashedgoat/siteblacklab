@@ -53,7 +53,7 @@
   var box = $('#fileiras');
   var rows = [];
   styles.forEach(function (s, si) {
-    var sec = el('section', 'fileira' + (si === 0 ? ' destaque' : '') + (si === styles.length - 1 && styles.length > 1 ? ' premium' : ''));
+    var sec = el('section', 'fileira' + (si === 0 ? ' destaque' : ''));
     sec.style.setProperty('--i', si);
     sec.setAttribute('aria-label', s.name);
     var head = el('div', 'f-head');

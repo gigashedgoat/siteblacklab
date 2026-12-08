@@ -13,7 +13,7 @@ window.BL = {
 
   hero: {
     title: 'Narrativas que vendem.',
-    sub: 'Copywriting, e edição estratégica para transformar vídeos comuns em peças de marketing que prendem a atenção e geram venda.'
+    sub: 'Copywriting e edição estratégica para transformar vídeos comuns em peças de marketing que prendem atenção e geram vendas.'
   },
 
   niches: [
