@@ -101,19 +101,19 @@ ul{list-style:none}
 .estilos-titulo{font:700 2rem/1 var(--sans);text-transform:uppercase}
 
 /* PROVAS SOCIAIS */
-.provas{padding:64px 0 48px}
-.provas-head{text-align:center;padding:0 24px 32px}
-.provas-label{font-size:9.6px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
-.provas-titulo{font:400 2.2rem/1 var(--cond);text-transform:uppercase}
+.provas{padding:48px 0 0}
+.provas-head{text-align:center;padding:0 24px 24px}
+.provas-label{font-size:9.6px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.provas-titulo{font:700 1.8rem/1 var(--sans);text-transform:uppercase}
 .provas-wrap{overflow:hidden;-webkit-mask:linear-gradient(to right,transparent 0,#000 60px,#000 calc(100% - 60px),transparent 100%);mask:linear-gradient(to right,transparent 0,#000 60px,#000 calc(100% - 60px),transparent 100%)}
 .provas-track{display:flex;gap:10px;width:max-content;animation:marquee 55s linear infinite}
 .provas-track:hover{animation-play-state:paused}
-.provas-track img{height:200px;width:auto;object-fit:cover;flex:none;border-radius:6px}
+.provas-track img{height:180px;width:auto;object-fit:cover;flex:none;border-radius:6px}
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* CTA */
-.cta{max-width:448px;margin:64px auto 0;padding:64px 24px;text-align:center}
-.cta h2{font:800 30px/1.25 var(--sans);letter-spacing:-.05em}
+.cta{max-width:480px;margin:0 auto;padding:48px 24px 56px;text-align:center}
+.cta h2{font:700 26px/1.35 var(--sans);color:var(--muted)}
 .cta-btn{margin-top:32px;display:flex;min-height:56px;width:100%;align-items:center;justify-content:center;gap:12px;border-radius:999px;background:#25D366;color:#fff;font-size:16px;font-weight:700;padding:0 32px;transition:transform .3s var(--ease),box-shadow .3s}
 .cta-btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px -10px rgba(37,211,102,.5)}
 
