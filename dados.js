@@ -30,12 +30,12 @@ window.BL = {
   ],
 
   styles: [
+    { id: 'corporate', name: 'Motion Corporate', pill: 'O mais pedido pra tráfego',
+      desc: 'Institucional com acabamento de anúncio: títulos fortes, dado na tela e narração. Passa autoridade sem perder o ritmo.' },
     { id: 'direct', name: 'Direct Response', pill: 'Conversão direta',
       desc: 'Gancho agressivo, corte rápido e CTA direto. Feito pra parar o dedo e gerar clique na primeira exibição.' },
     { id: 'ugc', name: 'UGC IA', pill: 'Rápido de testar',
       desc: 'Feito com apoio de IA, com cara de conteúdo real. Ótimo pra validar ângulos e ofertas low ticket.' },
-    { id: 'corporate', name: 'Motion Corporate', pill: 'O mais pedido pra tráfego',
-      desc: 'Institucional com acabamento de anúncio: títulos fortes, dado na tela e narração. Passa autoridade sem perder o ritmo.' },
     { id: 'saas', name: 'Motion SaaS', pill: 'Para apps e software',
       desc: 'Interface, fluxo de tela e produto em movimento. Mostra o valor do software antes de pedir o clique.' }
   ],
