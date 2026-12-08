@@ -33,7 +33,7 @@
       intro.classList.add('out');
       try { sessionStorage.setItem('bl-intro', '1'); } catch (e) {}
     };
-    setTimeout(done, 2200);
+    setTimeout(done, 2600);
     intro.addEventListener('click', done);
   }
 
