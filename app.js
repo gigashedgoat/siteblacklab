@@ -236,18 +236,24 @@
 
   /* ---------- lightbox provas ---------- */
   var provaLb = $('#provaLb'), provaLbImg = $('#provaLbImg');
+  function openProva(src) { provaLbImg.src = src; provaLb.hidden = false; document.body.classList.add('locked'); }
+  function closeProva() { provaLb.hidden = true; document.body.classList.remove('locked'); provaLbImg.src = ''; }
   if (provaLb) {
     $$('.prova-item').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        provaLbImg.src = btn.dataset.src;
-        provaLb.hidden = false;
-        document.body.classList.add('locked');
+      var txStart = 0, tyStart = 0;
+      btn.addEventListener('touchstart', function (e) {
+        txStart = e.touches[0].clientX; tyStart = e.touches[0].clientY;
+      }, { passive: true });
+      btn.addEventListener('touchend', function (e) {
+        var dx = Math.abs(e.changedTouches[0].clientX - txStart);
+        var dy = Math.abs(e.changedTouches[0].clientY - tyStart);
+        if (dx < 10 && dy < 10) { e.preventDefault(); openProva(btn.dataset.src); }
       });
+      btn.addEventListener('click', function () { openProva(btn.dataset.src); });
     });
-    $('#provaLbClose').addEventListener('click', function () {
-      provaLb.hidden = true;
-      document.body.classList.remove('locked');
-    });
+    $('#provaLbClose').addEventListener('click', closeProva);
+    $('#provaLbClose').addEventListener('touchend', function (e) { e.preventDefault(); closeProva(); });
+    provaLb.addEventListener('click', function (e) { if (e.target === provaLb) closeProva(); });
   }
 
   /* ---------- teclado ---------- */
