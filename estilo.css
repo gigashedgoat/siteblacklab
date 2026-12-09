@@ -60,7 +60,7 @@ ul{list-style:none}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @media(min-width:640px){.hero h1{font-size:80px}}
 
-.port-link{width:min(1152px,100% - 48px);margin:0 auto 4px;padding:0 16px}
+.port-link{text-align:center;margin:0 0 4px;padding:0 16px}
 .port-link a{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:underline;text-underline-offset:3px;transition:color .3s}
 .port-link a:hover{color:var(--fg)}
 
